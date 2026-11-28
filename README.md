@@ -113,6 +113,8 @@ gitburger/
 
 要重发已有版本，就在 Actions 里手动跑 `release`、填上 tag——会更新那次 Release 的说明和附件。
 
+小坑：别把 tag 打在 `[skip ci]` 的 bot 卡片提交上——GitHub 会跳过那次 push 的所有工作流，Release 就不会出现（咱踩过一次）。
+
 ## License
 
 MIT

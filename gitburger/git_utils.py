@@ -11,6 +11,7 @@ from typing import Dict, List, Optional
 RECORD = "\x1e"
 FIELD = "\x1f"
 MARKER_RE = re.compile(r"\b(TODO|FIXME|HACK|XXX)\b")
+DOC_SUFFIXES = (".md", ".markdown", ".rst", ".txt")
 
 
 class BurgerError(RuntimeError):
@@ -58,7 +59,13 @@ def marker_count(sha: str, cwd: Optional[str] = None) -> int:
 
     raw = _run(["show", "--unified=0", "--no-color", "--format=", sha], cwd)
     total = 0
+    path = ""
     for line in raw.splitlines():
+        if line.startswith("+++ b/"):
+            path = line[6:]
+            continue
+        if path.lower().endswith(DOC_SUFFIXES):
+            continue
         if line.startswith("+") and not line.startswith("+++"):
             total += len(MARKER_RE.findall(line))
     return total
