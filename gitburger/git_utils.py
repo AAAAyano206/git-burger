@@ -11,7 +11,7 @@ from typing import Dict, List, Optional
 RECORD = "\x1e"
 FIELD = "\x1f"
 MARKER_RE = re.compile(r"\b(TODO|FIXME|HACK|XXX)\b")
-DOC_SUFFIXES = (".md", ".markdown", ".rst", ".txt")
+DOC_SUFFIXES = (".md", ".markdown", ".rst", ".txt", ".svg")
 
 
 class BurgerError(RuntimeError):
