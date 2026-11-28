@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "git-burger"
+version = "0.1.0"
+description = "把今天的提交叠成一个汉堡"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "ayano" }]
+keywords = ["git", "cli", "fun", "terminal", "burger"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+dependencies = []
+
+[project.scripts]
+burger = "gitburger.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/AAAAyano206/git-burger"
+Repository = "https://github.com/AAAAyano206/git-burger"
+
+[tool.hatch.build.targets.wheel]
+packages = ["gitburger"]

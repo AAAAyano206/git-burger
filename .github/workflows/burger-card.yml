@@ -1,0 +1,36 @@
+name: burger card
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "30 15 * * *"   # 北京时间 23:30
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-actions[bot]'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install .
+      - name: Draw burger
+        run: burger card -o burger.svg
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- burger.svg; then
+            echo "no change"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add burger.svg
+          git commit -m "chore: update burger card [skip ci]"
+          git push
