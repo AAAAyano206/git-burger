@@ -10,7 +10,7 @@ from typing import Dict, List, Optional
 
 RECORD = "\x1e"
 FIELD = "\x1f"
-MARKER_RE = re.compile(r"\b(TODO|FIXME|HACK|XXX)\b")
+MARKER_RE = re.compile(r"^\s*(?:#|//|/\*|\*|<!--|;|--|%)\s*(TODO|FIXME|HACK|XXX)\b")
 DOC_SUFFIXES = (".md", ".markdown", ".rst", ".txt", ".svg")
 
 
@@ -55,7 +55,7 @@ def parse_date(value: Optional[str]) -> dt.date:
 
 
 def marker_count(sha: str, cwd: Optional[str] = None) -> int:
-    """数一次提交新增行里的 TODO/FIXME/HACK/XXX。"""
+    """数一次提交新增的注释行里的 TODO/FIXME/HACK/XXX。"""
 
     raw = _run(["show", "--unified=0", "--no-color", "--format=", sha], cwd)
     total = 0
