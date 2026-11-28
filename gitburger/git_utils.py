@@ -67,7 +67,7 @@ def marker_count(sha: str, cwd: Optional[str] = None) -> int:
         if path.lower().endswith(DOC_SUFFIXES):
             continue
         if line.startswith("+") and not line.startswith("+++"):
-            total += len(MARKER_RE.findall(line))
+            total += len(MARKER_RE.findall(line[1:]))
     return total
 
 
