@@ -169,10 +169,11 @@ def build_svg(burger: Dict[str, object], repo: str) -> str:
         '<text x="%d" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" '
         'font-size="21" fill="#b4503a">%s</text>' % (px + 152, _number(int(stats.get("deletions", 0))))
     )
+    markers = int(stats.get("markers", 0))
+    pit_text = "没有坑，今天不用加洋葱" if not markers else "%d 个坑（TODO / FIXME），做成洋葱" % markers
     add(
         '<text x="%d" y="222" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" '
-        'font-size="13" fill="#8a7259">%d 个坑（TODO / FIXME），做成洋葱</text>'
-        % (px, int(stats.get("markers", 0)))
+        'font-size="13" fill="#8a7259">%s</text>' % (px, pit_text)
     )
 
     row_y = 272
