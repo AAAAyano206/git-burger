@@ -3,7 +3,7 @@
 <rect width="760" height="540" fill="url(#bg)"/>
 <rect width="760" height="540" fill="url(#warm)"/>
 <text x="48" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="4" fill="#a08563">git-burger</text>
-<text x="712" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2" fill="#a08563">2026-11-28 · 12 次提交</text>
+<text x="712" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2" fill="#a08563">2026-11-28 · 14 次提交</text>
 <line x1="48" y1="64" x2="712" y2="64" stroke="#e2cdaf" stroke-width="1"/>
 <ellipse cx="208" cy="472" rx="132" ry="13" fill="#8a6a4a" opacity="0.13"/>
 <ellipse cx="208" cy="470" rx="96" ry="8" fill="#8a6a4a" opacity="0.10"/>
@@ -21,16 +21,16 @@
 <path d="M 122 254.0 C 122 202.0 294 202.0 294 254.0 Z" fill="#e8a851"/><path d="M 142 236.0 C 168 214.0 248 214.0 274 236.0" stroke="#f7c987" stroke-width="3" fill="none" opacity="0.75"/><ellipse cx="156" cy="230.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(-18 156 230.0)" opacity="0.95"/><ellipse cx="186" cy="220.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(8 186 220.0)" opacity="0.95"/><ellipse cx="218" cy="218.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(24 218 218.0)" opacity="0.95"/><ellipse cx="248" cy="224.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(-8 248 224.0)" opacity="0.95"/><ellipse cx="266" cy="240.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(16 266 240.0)" opacity="0.95"/><ellipse cx="146" cy="246.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(6 146 246.0)" opacity="0.95"/><ellipse cx="236" cy="242.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(-20 236 242.0)" opacity="0.95"/><ellipse cx="208" cy="234.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(0 208 234.0)" opacity="0.95"/><ellipse cx="170" cy="242.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(30 170 242.0)" opacity="0.95"/><ellipse cx="262" cy="228.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(12 262 228.0)" opacity="0.95"/><ellipse cx="200" cy="224.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(-32 200 224.0)" opacity="0.95"/><ellipse cx="226" cy="246.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(22 226 246.0)" opacity="0.95"/>
 <text x="352" y="118" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" fill="#3a2a1c">今日汉堡</text>
 <text x="352" y="146" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#8a7259">2026-11-28 · 19 个文件 · 高度 252 px</text>
-<text x="352" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" fill="#4a7c3f">+1,320</text>
+<text x="352" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" fill="#4a7c3f">+1,329</text>
 <text x="490" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" fill="#b4503a">-</text>
-<text x="504" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" fill="#b4503a">88</text>
+<text x="504" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" fill="#b4503a">102</text>
 <text x="352" y="222" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#8a7259">0 个坑（TODO / FIXME），做成洋葱</text>
 <circle cx="358" cy="268" r="6" fill="#8a4b2f"/>
 <text x="374" y="272" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" fill="#4a3626">牛肉饼 × 3</text>
 <circle cx="358" cy="298" r="6" fill="#93b84a"/>
 <text x="374" y="302" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" fill="#4a3626">酸黄瓜 × 6</text>
 <line x1="352" y1="446" x2="712" y2="446" stroke="#e2cdaf" stroke-width="1"/>
-<text x="352" y="474" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#8a7259">≈ 3,208 kcal</text>
+<text x="352" y="474" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#8a7259">≈ 3,240 kcal</text>
 <text x="712" y="474" text-anchor="end" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#8a7259">9 层食材</text>
 <text x="48" y="512" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#a08563">git-burger · 每层都是一次提交</text>
 <text x="712" y="512" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#a08563">git-burger</text>
