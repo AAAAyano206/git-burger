@@ -76,6 +76,18 @@ burger json     # 原始数据（提交、行数、坑）
 
 「高度」是把每层的厚度加起来（面包 + 食材 + 洋葱），单位是像素；「kcal」是个玩笑，不用当真。
 
+## 统计整个账号（可选）
+
+默认只看当前仓库。想叠「今天一整天写了什么」，加上 `--github`：
+
+```bash
+burger --github AAAAyano206 show
+burger --github AAAAyano206 card -o burger.svg
+```
+
+会通过 GitHub API 拉取该账号当天的提交（公开仓库，UTC 日界），
+`GITHUB_TOKEN` 可选，有它请求额度更高。
+
 ## 每天自动更新卡片
 
 `.github/workflows/burger-card.yml` 每天北京时间 23:30 跑一次：在当前仓库生成 `burger.svg`，变了就由 bot 提交一次（`[skip ci]`）。也可以手动触发。

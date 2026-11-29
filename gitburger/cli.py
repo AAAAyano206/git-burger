@@ -9,6 +9,7 @@ import sys
 from . import __version__
 from .card import write_svg
 from .core import build
+from . import remote
 from .git_utils import BurgerError, day_commits, parse_date, repo_name, repo_root
 from .render import format_burger, format_ingredients, supports_color
 
@@ -18,6 +19,7 @@ def _common() -> argparse.ArgumentParser:
     common.add_argument("--repo", default=argparse.SUPPRESS, help="仓库路径（默认当前目录）")
     common.add_argument("--date", default=argparse.SUPPRESS, help="看哪一天，格式 YYYY-MM-DD")
     common.add_argument("--no-color", action="store_true", default=argparse.SUPPRESS, help="不要颜色")
+    common.add_argument("--github", default=argparse.SUPPRESS, metavar="LOGIN", help="统计整个 GitHub 账号")
     return common
 
 
@@ -27,6 +29,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--repo", default=argparse.SUPPRESS, help="仓库路径（默认当前目录）")
     parser.add_argument("--date", default=argparse.SUPPRESS, help="看哪一天，格式 YYYY-MM-DD")
     parser.add_argument("--no-color", action="store_true", default=argparse.SUPPRESS, help="不要颜色")
+    parser.add_argument("--github", default=argparse.SUPPRESS, metavar="LOGIN", help="统计整个 GitHub 账号")
 
     common = _common()
     sub = parser.add_subparsers(dest="command")
@@ -40,11 +43,15 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def _load(args: argparse.Namespace):
-    repo = getattr(args, "repo", None)
     day = parse_date(getattr(args, "date", None))
+    login = getattr(args, "github", None)
+    if login:
+        commits = remote.day_commits(login, day)
+        return "%s（整个账号）" % login, day, commits, build(commits, day)
+    repo = getattr(args, "repo", None)
     root = repo_root(repo)
     commits = day_commits(root, day)
-    return root, day, commits, build(commits, day)
+    return repo_name(root), day, commits, build(commits, day)
 
 
 def _commit_rows(commits):
@@ -68,14 +75,14 @@ def main(argv=None) -> int:
 
     try:
         if args.command == "card":
-            root, day, _commits, burger = _load(args)
-            write_svg(args.output, burger, repo_name(root))
+            label, day, _commits, burger = _load(args)
+            write_svg(args.output, burger, label)
             print("汉堡画好了：%s" % args.output)
             return 0
         if args.command == "json":
-            root, day, commits, burger = _load(args)
+            label, day, commits, burger = _load(args)
             data = dict(burger)
-            data["repo"] = repo_name(root)
+            data["repo"] = label
             data["commits"] = _commit_rows(commits)
             print(
                 json.dumps(
@@ -90,9 +97,9 @@ def main(argv=None) -> int:
             _root, _day, _commits, burger = _load(args)
             print(format_ingredients(burger, color=color))
             return 0
-        _root, _day, _commits, burger = _load(args)
+        _label, _day, _commits, burger = _load(args)
         print(format_burger(burger, color=color))
         return 0
-    except BurgerError as error:
+    except (BurgerError, remote.RemoteError) as error:
         print("burger: %s" % error, file=sys.stderr)
         return 2

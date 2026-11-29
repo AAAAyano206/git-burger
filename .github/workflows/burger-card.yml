@@ -24,7 +24,9 @@ jobs:
       - name: Install
         run: pip install .
       - name: Draw burger
-        run: burger card -o burger.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: burger card -o burger.svg --github ${{ github.repository_owner }}
       - name: Commit if changed
         run: |
           if git diff --quiet -- burger.svg; then

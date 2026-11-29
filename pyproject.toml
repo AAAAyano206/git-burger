@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "git-burger"
-version = "0.1.0"
+version = "0.2.0"
 description = "把今天的提交叠成一个汉堡"
 readme = "README.md"
 requires-python = ">=3.9"
