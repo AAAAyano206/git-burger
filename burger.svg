@@ -3,33 +3,23 @@
 <rect width="760" height="540" fill="url(#bg)"/>
 <rect width="760" height="540" fill="url(#warm)"/>
 <text x="48" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="4" fill="#a08563">git-burger</text>
-<text x="712" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2" fill="#a08563">2026-12-04 · 10 次提交</text>
+<text x="712" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2" fill="#a08563">2026-12-05 · 0 次提交</text>
 <line x1="48" y1="64" x2="712" y2="64" stroke="#e2cdaf" stroke-width="1"/>
 <ellipse cx="208" cy="472" rx="132" ry="13" fill="#8a6a4a" opacity="0.13"/>
 <ellipse cx="208" cy="470" rx="96" ry="8" fill="#8a6a4a" opacity="0.10"/>
 <rect x="120" y="428.0" width="176" height="34" rx="16" fill="url(#bun)"/>
 <rect x="128" y="431.0" width="160" height="3" rx="1.5" fill="#f8d9a8" opacity="0.8"/>
-<g><rect x="126.0" y="402.0" width="164.0" height="26.0" rx="8" fill="#8a4b2f"/><rect x="134.0" y="404.0" width="148.0" height="2" rx="1" fill="#ffffff" opacity="0.28"/><rect x="134.0" y="423.0" width="148.0" height="3" rx="1.5" fill="#6d3a23" opacity="0.45"/></g>
-<g><rect x="126.0" y="376.0" width="164.0" height="26.0" rx="8" fill="#8a4b2f"/><rect x="134.0" y="378.0" width="148.0" height="2" rx="1" fill="#ffffff" opacity="0.28"/><rect x="134.0" y="397.0" width="148.0" height="3" rx="1.5" fill="#6d3a23" opacity="0.45"/></g>
-<g><rect x="126.0" y="350.0" width="164.0" height="26.0" rx="8" fill="#8a4b2f"/><rect x="134.0" y="352.0" width="148.0" height="2" rx="1" fill="#ffffff" opacity="0.28"/><rect x="134.0" y="371.0" width="148.0" height="3" rx="1.5" fill="#6d3a23" opacity="0.45"/></g>
-<g><rect x="126.0" y="324.0" width="164.0" height="26.0" rx="8" fill="#8a4b2f"/><rect x="134.0" y="326.0" width="148.0" height="2" rx="1" fill="#ffffff" opacity="0.28"/><rect x="134.0" y="345.0" width="148.0" height="3" rx="1.5" fill="#6d3a23" opacity="0.45"/></g>
-<g><rect x="126.0" y="298.0" width="164.0" height="26.0" rx="8" fill="#8a4b2f"/><rect x="134.0" y="300.0" width="148.0" height="2" rx="1" fill="#ffffff" opacity="0.28"/><rect x="134.0" y="319.0" width="148.0" height="3" rx="1.5" fill="#6d3a23" opacity="0.45"/></g>
-<g><rect x="126.0" y="272.0" width="164.0" height="26.0" rx="8" fill="#8a4b2f"/><rect x="134.0" y="274.0" width="148.0" height="2" rx="1" fill="#ffffff" opacity="0.28"/><rect x="134.0" y="293.0" width="148.0" height="3" rx="1.5" fill="#6d3a23" opacity="0.45"/></g>
-<g><rect x="126.0" y="246.0" width="164.0" height="26.0" rx="8" fill="#8a4b2f"/><rect x="134.0" y="248.0" width="148.0" height="2" rx="1" fill="#ffffff" opacity="0.28"/><rect x="134.0" y="267.0" width="148.0" height="3" rx="1.5" fill="#6d3a23" opacity="0.45"/></g>
-<g><rect x="126.0" y="220.0" width="164.0" height="26.0" rx="8" fill="#8a4b2f"/><rect x="134.0" y="222.0" width="148.0" height="2" rx="1" fill="#ffffff" opacity="0.28"/><rect x="134.0" y="241.0" width="148.0" height="3" rx="1.5" fill="#6d3a23" opacity="0.45"/></g>
-<g><rect x="126.0" y="194.0" width="164.0" height="26.0" rx="8" fill="#8a4b2f"/><rect x="134.0" y="196.0" width="148.0" height="2" rx="1" fill="#ffffff" opacity="0.28"/><rect x="134.0" y="215.0" width="148.0" height="3" rx="1.5" fill="#6d3a23" opacity="0.45"/></g>
-<path d="M 122 194.0 C 122 142.0 294 142.0 294 194.0 Z" fill="#e8a851"/><path d="M 142 176.0 C 168 154.0 248 154.0 274 176.0" stroke="#f7c987" stroke-width="3" fill="none" opacity="0.75"/><ellipse cx="156" cy="170.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(-18 156 170.0)" opacity="0.95"/><ellipse cx="186" cy="160.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(8 186 160.0)" opacity="0.95"/><ellipse cx="218" cy="158.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(24 218 158.0)" opacity="0.95"/><ellipse cx="248" cy="164.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(-8 248 164.0)" opacity="0.95"/><ellipse cx="266" cy="180.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(16 266 180.0)" opacity="0.95"/><ellipse cx="146" cy="186.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(6 146 186.0)" opacity="0.95"/><ellipse cx="236" cy="182.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(-20 236 182.0)" opacity="0.95"/><ellipse cx="208" cy="174.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(0 208 174.0)" opacity="0.95"/><ellipse cx="170" cy="182.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(30 170 182.0)" opacity="0.95"/><ellipse cx="262" cy="168.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(12 262 168.0)" opacity="0.95"/><ellipse cx="200" cy="164.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(-32 200 164.0)" opacity="0.95"/><ellipse cx="226" cy="186.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(22 226 186.0)" opacity="0.95"/>
+<path d="M 122 428.0 C 122 376.0 294 376.0 294 428.0 Z" fill="#e8a851"/><path d="M 142 410.0 C 168 388.0 248 388.0 274 410.0" stroke="#f7c987" stroke-width="3" fill="none" opacity="0.75"/><ellipse cx="156" cy="404.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(-18 156 404.0)" opacity="0.95"/><ellipse cx="186" cy="394.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(8 186 394.0)" opacity="0.95"/><ellipse cx="218" cy="392.0" rx="4.2" ry="2.4" fill="#fff1d2" transform="rotate(24 218 392.0)" opacity="0.95"/>
 <text x="352" y="118" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" fill="#3a2a1c">今日汉堡</text>
-<text x="352" y="146" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#8a7259">2026-12-04 · 257 个文件 · 高度 312 px</text>
-<text x="352" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" fill="#4a7c3f">+115,146</text>
+<text x="352" y="146" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#8a7259">2026-12-05 · 0 个文件 · 高度 78 px</text>
+<text x="352" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" fill="#4a7c3f">+0</text>
 <text x="490" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" fill="#b4503a">-</text>
-<text x="504" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" fill="#b4503a">262</text>
+<text x="504" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" fill="#b4503a">0</text>
 <text x="352" y="222" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#8a7259">没有坑，今天不用加洋葱</text>
-<circle cx="358" cy="268" r="6" fill="#8a4b2f"/>
-<text x="374" y="272" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" fill="#4a3626">牛肉饼 × 9</text>
+<text x="352" y="272" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" fill="#9b866d">今天还没有提交，只有两片面包。</text>
 <line x1="352" y1="446" x2="712" y2="446" stroke="#e2cdaf" stroke-width="1"/>
-<text x="352" y="474" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#8a7259">≈ 231,034 kcal</text>
-<text x="712" y="474" text-anchor="end" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#8a7259">9 层食材</text>
+<text x="352" y="474" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#8a7259">≈ 120 kcal</text>
+<text x="712" y="474" text-anchor="end" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#8a7259">0 层食材</text>
 <text x="48" y="512" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#a08563">git-burger · 每层都是一次提交</text>
 <text x="712" y="512" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#a08563">AAAAyano206（整个账号）</text>
 </svg>
